@@ -35,5 +35,4 @@ python main.py
 ```
 Note: the beep alert uses `winsound`, so it runs on Windows.
 
-## Team
-Team project, 5 members.
+
