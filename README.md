@@ -34,5 +34,6 @@ pip install -r requirements.txt
 python main.py
 ```
 Note: the beep alert uses `winsound`, so it runs on Windows.
-
-
+ 
+## Output
+![Output](output.png)
